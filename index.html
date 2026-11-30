@@ -11,7 +11,7 @@
 
 <header>
     <h1>Anudeepthi Senthil Kumar</h1>
-    <p>M.S. Statistics Candidate | B.S. Data Science, Minor in Computer Science | University of Georgia</p>
+    <p>M.S. Statistics Student | B.S. Data Science, Minor in Computer Science | University of Georgia</p>
 
     <p>
         <a href="mailto:anudeepthi.sk@gmail.com">anudeepthi.sk@gmail.com</a> |
@@ -24,11 +24,12 @@
     <h2>About Me</h2>
     <p>
         Graduate Statistics student at the University of Georgia with experience in
-        data science, machine learning, financial analytics, software engineering,
-        and database systems. Completed three internships at Unum Group across
-        Data Technology, Data Governance & Quality, and O&E Tech Run Program
-        Management. Interested in Data Science, Machine Learning Engineering,
-        Analytics, and Software Engineering opportunities.
+        data analytics, business intelligence, statistical modeling, machine learning,
+        and AI-powered applications. Completed three internships at Unum Group across
+        Data Technology, Data Governance &amp; Quality, and Program
+        Management, building Power BI reporting, SQL-based data quality analysis, and
+        AI adoption guidance. Interested in Data Analytics, Business Analysis, Data Science,
+        and Machine Learning opportunities.
     </p>
 </section>
 
@@ -36,19 +37,26 @@
     <h2>Professional Experience</h2>
 
     <div class="project">
-        <h3>O&E Tech Run – Program Manager Intern | Unum Group</h3>
+        <h3>Tech Program Manager Intern | Unum Group</h3>
         <p>
-            Analyzed financial reporting data including cost plans, resource allocations,
-            and operational expenditures. Developed Power Query pipelines supporting
-            automated reporting workflows and executive decision-making.
+            Proposed and led a migration from static Power Query files to Power BI, building
+            data pipelines across 10+ reports adopted by AVPs and Program Managers, with report
+            outputs presented to SVP leadership.
+        </p>
+        <p>
+            Designed a Power BI timesheet reporting tool with cost-center-level filtering for
+            enterprise-wide rollout, and analyzed financial, resource, and operational datasets,
+            including ServiceNow data, to inform technology portfolio planning and budgeting.
         </p>
     </div>
 
     <div class="project">
-        <h3>Data Governance & Quality Intern | Unum Group</h3>
+        <h3>Data Governance &amp; Quality Intern | Unum Group</h3>
         <p>
-            Conducted business intelligence analysis supporting enterprise data governance,
-            workflow optimization, root-cause analysis, and reporting consistency initiatives.
+            Directed SQL-based data quality analysis of ServiceNow workflow failures, identifying
+            root causes and implementing fixes that strengthened data integrity across reporting
+            pipelines. Led a 5-person intern team to deliver the Vision Product marketing pitch
+            to leadership.
         </p>
     </div>
 
@@ -65,17 +73,21 @@
     <h2>Technical Skills</h2>
 
     <ul>
-        <li><strong>Languages:</strong> Python, Java, SQL, R, JavaScript, Scala</li>
+        <li><strong>Languages:</strong> Python, R, SQL, Java, JavaScript, Scala, MATLAB</li>
 
         <li><strong>Machine Learning:</strong> PyTorch, Scikit-Learn, Deep Learning,
             Neural Networks, Regression, Classification, Feature Engineering,
             Model Evaluation</li>
 
-        <li><strong>Data & Analytics:</strong> Pandas, NumPy, Statistical Modeling,
-            Experimental Design, Power Query, Tableau, MySQL</li>
+        <li><strong>Data &amp; Analytics:</strong> Power BI, Power Query, Snowflake, PostgreSQL,
+            MySQL, Tableau, Alteryx, Excel, Pandas, NumPy</li>
 
-        <li><strong>Frameworks & Tools:</strong> Spring Boot, JDBC, Docker,
-            Git, Maven, AWS Cloud Practitioner, Alteryx, Vercel, Chart.js,
+        <li><strong>Statistics:</strong> Statistical Modeling, Time Series Analysis and Forecasting,
+            Multivariate Analysis (PCA, Factor Analysis, LDA), Statistical Process Control, ANOVA,
+            Experimental Design</li>
+
+        <li><strong>Frameworks &amp; Tools:</strong> ServiceNow, Clarity PPM, Git, Docker,
+            AWS Cloud Practitioner, Streamlit, Spring Boot, JDBC, Maven, Vercel, Chart.js,
             Anthropic API, Claude AI</li>
     </ul>
 </section>
@@ -111,6 +123,53 @@
             Developed an interactive Streamlit dashboard with dynamic filtering and visualizations for housing market trends and economic comparisons.
             Integrated Claude AI to generate automated insights, detect affordability risks, and produce natural-language economic summaries from structured data.
             Implemented modular system architecture separating ingestion, analytics, and AI services to ensure scalability and maintainability.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Eigenbeans | Dimension Reduction and Classification of Dry Beans</h3>
+        <p>
+            Compared principal component analysis, factor analysis, and linear discriminant
+            analysis on the UCI Dry Bean dataset (13,543 beans, 16 size and shape measurements,
+            7 varieties) as part of a 3-person team. Evaluated each method with 10-fold
+            cross-validated LDA classification in R (MASS, psych).
+        </p>
+        <p>
+            Showed that 3&ndash;5 dimensions matched or beat the 90.4% accuracy of all 16
+            measurements, with LDA reaching 90% using only three discriminants and PCA peaking
+            at 90.8% with five components. Found that standard rules (scree plot, Kaiser rule,
+            proportion of trace) consistently kept too few dimensions, so the number of
+            dimensions should be chosen by classification accuracy.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Forecasting the 11-Year Sunspot Cycle | Time Series Analysis</h3>
+        <p>
+            Modeled 289 years (1700&ndash;1988) of yearly sunspot numbers from WDC-SILSO in R,
+            using ACF and PACF analysis to identify an AR(9) model and estimating it with
+            Yule-Walker and maximum likelihood.
+        </p>
+        <p>
+            Compared AR(9), MA(2), and ARMA(3,4) models using AIC, BIC, coefficient tests, and
+            Ljung-Box residual checks. Recommended AR(9), which had the lowest AIC and was the
+            only model with white-noise residuals, and forecast 20 years ahead with 80% and 95%
+            prediction intervals that follow the 11-year solar cycle.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Manufacturing Quality Assurance | Statistical Process Control and ANOVA</h3>
+        <p>
+            Analyzed 1,000 manufacturing defect records across 26 weekly subgroups in R, building
+            Phase I variable-sample-size p-charts, X-bar and s charts, and a c-chart, and applying
+            Western Electric zone rules.
+        </p>
+        <p>
+            Flagged an out-of-control week in the critical-defect rate and used chi-square tests to
+            rule out a shift in defect mix, then confirmed repair costs were stable. Screened all
+            two-way ANOVA models across defect type, severity, inspection method, and location
+            with a Bonferroni correction, finding no significant drivers of repair cost.
         </p>
     </div>
 
